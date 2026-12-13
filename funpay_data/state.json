@@ -1,8 +1,19 @@
 {
  "2615704": {
   "name": "ComradeD",
-  "last_check": "2026-12-13 19:10:45",
-  "offers": {},
+  "last_check": "2026-12-13 20:26:55",
+  "offers": {
+   "2615704-582-209-13259-106": {
+    "id": "2615704-582-209-13259-106",
+    "section": "Сферы Path of Exile 2",
+    "server": "Conquerors of Wraeclast",
+    "price": 64.15,
+    "currency": "₽",
+    "qty": 50.0,
+    "first_seen": "2026-12-13 20:26:55",
+    "last_seen": "2026-12-13 20:26:55"
+   }
+  },
   "daily": {
    "2026-11-21": {
     "qty": 500.0,
@@ -24,7 +35,7 @@
  },
  "173106": {
   "name": "Skullxbasher",
-  "last_check": "2026-12-13 19:10:45",
+  "last_check": "2026-12-13 20:26:55",
   "offers": {},
   "daily": {
    "2026-12-01": {
